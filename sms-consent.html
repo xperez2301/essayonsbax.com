@@ -6,28 +6,33 @@
   <title>SMS Consent | Essayons BAX Recovery & Logistics</title>
   <meta name="description" content="Opt in to receive dispatch and logistics SMS messages from Essayons BAX Recovery & Logistics.">
   <link rel="canonical" href="https://essayonsbax.com/sms-consent.html">
-    <link rel="icon" type="image/png" href="assets/essayons-bax-mark.png">
-    <meta property="og:image" content="https://essayonsbax.com/assets/essayons-bax-logo-web.png">
+  <link rel="icon" type="image/png" href="assets/essayons-bax-favicon.png">
+    <meta property="og:image" content="https://essayonsbax.com/assets/essayons-bax-logo-official-og.jpg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html">
-        <img class="brand-logo" src="assets/essayons-bax-mark.png" alt="Essayons BAX mark">
-        <span>
-          <span class="brand-name">Essayons BAX</span>
-          <span class="brand-subtitle">Recovery & Logistics</span>
-        </span>
+    <div class="header-shell">
+      <a class="brand" href="index.html" aria-label="Essayons BAX Recovery &amp; Logistics home">
+        <img class="brand-logo" src="assets/essayons-bax-logo.jpg" alt="Essayons BAX Recovery &amp; Logistics" width="1500" height="500">
       </a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="sms.html">SMS Terms</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a class="portal-link" href="https://eoms.essayonsbax.com" target="_blank" rel="noopener noreferrer">Staff Login</a>
-      </nav>
+      <div class="header-side">
+        <div class="utility-ribbon" aria-label="Contact details">
+          <a href="tel:+19792212292"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3A2 2 0 0 1 18.5 20 15.5 15.5 0 0 1 4 5.5a2 2 0 0 1 2.5-2z"/></svg>+1 (979) 221-2292</a>
+          <a href="mailto:dispatch@essayonsbax.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>dispatch@essayonsbax.com</a>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg>Caldwell, TX</span>
+        </div>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="capabilities.html">Services <span class="nav-caret" aria-hidden="true">▾</span></a>
+          <a href="yard.html">Caldwell Hub</a>
+          <a href="https://essayons-ops.apps.grok.bot" target="_blank" rel="noopener noreferrer">FITFO Portal</a>
+          <a href="index.html#about">About Us</a>
+          <a href="index.html#contact">Contact</a>
+          <a class="staff-login" href="https://essayons-ops.apps.grok.bot" target="_blank" rel="noopener noreferrer">Staff Login</a>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -36,13 +41,13 @@
       <div class="container">
         <p class="eyebrow">SMS opt-in</p>
         <h1>Dispatch notification consent</h1>
-        <p>Use this form to opt in to SMS messages from Essayons BAX Recovery & Logistics. This is the only website opt-in method for SMS dispatch notifications.</p>
+        <p>Use this form to opt in to 1-to-1 SMS messages from ESSAYONS BAX RECOVERY &amp; LOGISTICS LLC at (979) 221-2292. This is the only website opt-in method for SMS dispatch notifications. Review the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a> before you opt in.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <form class="form-card" data-consent-form>
+        <form class="form-card" data-consent-form method="post" action="mailto:dispatch@essayonsbax.com" enctype="text/plain" onsubmit="return false">
           <p class="required-note">Fields marked with an asterisk (*) are required. The mobile phone number field and SMS consent checkbox are required.</p>
           <div class="form-grid">
             <div>
@@ -51,7 +56,7 @@
             </div>
             <div>
               <label for="mobile_phone">Mobile phone number *</label>
-              <input id="mobile_phone" name="mobile_phone" type="tel" autocomplete="tel" placeholder="+1 210 555 0100" required>
+              <input id="mobile_phone" name="mobile_phone" type="tel" autocomplete="tel" placeholder="+1 979 555 0100" required>
             </div>
             <div>
               <label for="email">Email address</label>
@@ -59,7 +64,7 @@
             </div>
             <div>
               <label for="role_company">Role or company</label>
-              <input id="role_company" name="role_company" type="text" placeholder="Driver, dispatcher, contractor, or company">
+              <input id="role_company" name="role_company" type="text" placeholder="Driver or company">
             </div>
           </div>
           <div>
@@ -71,12 +76,13 @@
             <label class="checkbox-line" for="sms_consent">
               <input id="sms_consent" name="sms_consent" type="checkbox" required>
               <span>
-                I expressly consent to receive SMS text messages from Essayons BAX Recovery & Logistics at the mobile phone number provided above. Messages may include dispatch notifications, route assignments, pickup updates, delivery updates, operational communications, schedule changes, driver packet notifications, and logistics support messages. Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time. Reply HELP for assistance. Consent is not a condition of employment or service.
+                I expressly consent to receive 1-to-1 SMS text messages from ESSAYONS BAX RECOVERY &amp; LOGISTICS LLC at (979) 221-2292 on the mobile phone number provided above. Messages may include dispatch notifications, route assignments, pickup updates, delivery updates, operational communications, schedule changes, driver packet notifications, and logistics support messages. Message frequency varies. Message and data rates may apply. Reply STOP to cancel / opt out. Reply HELP for help. Consent is not a condition of employment or service.
               </span>
             </label>
           </div>
 
-          <p class="fine-print">By submitting this form, you acknowledge that you reviewed the <a href="sms.html">SMS Terms</a>, <a href="privacy.html">Privacy Policy</a>, and <a href="terms.html">Terms & Conditions</a>. Mobile opt-in information is not sold, rented, or shared with third parties for promotional or marketing purposes.</p>
+          <p class="fine-print">By submitting this form, you acknowledge that you reviewed the <a href="sms.html">SMS Terms</a>, <a href="privacy.html">Privacy Policy</a>, and <a href="terms.html">Terms &amp; Conditions</a>. SMS Privacy: No mobile opt-in data will be shared with third parties for marketing or promotional purposes.</p>
+          <noscript><p class="fine-print">If JavaScript is off, email <a href="mailto:dispatch@essayonsbax.com">dispatch@essayonsbax.com</a> with your name, mobile phone number, and this consent statement. Do not send the form through the page address.</p></noscript>
 
           <button class="button button-primary" type="submit">Submit SMS Consent</button>
           <p class="success-note" data-success-note>Your email application will open with the consent details. Please send the email to complete the submission.</p>
@@ -87,12 +93,49 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <p>© 2026 Essayons BAX Recovery & Logistics. All rights reserved.</p>
-      <div class="footer-links">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms & Conditions</a>
-        <a href="sms.html">SMS Terms</a>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/essayons-bax-logo.jpg" alt="Essayons BAX Recovery &amp; Logistics" width="1500" height="500">
+      </a>
+          <p>Texas Triangle logistics, warehousing, and regional freight. Headquarters: 335 Nagel Drive, Caldwell, TX 77836.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="capabilities.html">Capabilities</a></li>
+            <li><a href="yard.html">Caldwell Hub</a></li>
+            <li><a href="https://essayons-ops.apps.grok.bot" target="_blank" rel="noopener noreferrer">FITFO Portal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Compliance</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="sms.html">SMS Terms</a></li>
+            <li><a href="sms-consent.html">SMS Consent</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Staff</h4>
+          <ul>
+            <li><a href="https://essayons-ops.apps.grok.bot" target="_blank" rel="noopener noreferrer">Staff Login</a></li>
+            <li><a href="mailto:dispatch@essayonsbax.com">dispatch@essayonsbax.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-grid">
+        <p>© 2026 Essayons BAX Recovery &amp; Logistics. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="sms.html">SMS Terms</a>
+          <a href="sms-consent.html">SMS Consent</a>
+          <a href="https://essayons-ops.apps.grok.bot" target="_blank" rel="noopener noreferrer">FITFO Portal</a>
+          <a href="https://essayons-ops.apps.grok.bot" target="_blank" rel="noopener noreferrer">Staff Login</a>
+        </div>
       </div>
     </div>
   </footer>
