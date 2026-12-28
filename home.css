@@ -1,0 +1,40 @@
+/* Homepage-only adjustments */
+.mobile-header-actions{display:none}
+.button-quote{background:var(--teal-hot);color:#042028;border-radius:10px;padding:13px 18px;box-shadow:0 12px 24px -14px rgba(0,184,200,.9)}
+.button-quote:hover{background:#19c6d4;color:#042028}
+.button-quote svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.home-page .footer-links a.footer-staff-login{font-size:.72rem;color:#94A3B8;align-self:center}
+.home-page .footer-links a.footer-staff-login:hover,.home-page .footer-links a.footer-staff-login:focus-visible{color:#fff;text-decoration:underline}
+
+@media (min-width:1025px){
+  .home-page .service-strip-inner{grid-template-columns:repeat(3,1fr)}
+}
+
+@media (max-width:768px){
+  html:has(body.home-page){scroll-padding-top:80px}
+  .home-page .site-header{position:sticky;top:0}
+  .home-page .site-header .header-shell{display:flex;flex-direction:row;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:8px;min-height:64px;padding:8px 14px}
+  .home-page .site-header .brand{justify-content:flex-start;padding:0;min-width:0;flex:0 1 auto}
+  .home-page .site-header .brand-logo{width:156px;max-width:100%;height:auto}
+  .home-page .mobile-header-actions{display:flex;align-items:center;gap:6px;flex:none;margin-left:auto}
+  .home-page .mobile-header-cta,.home-page .mobile-menu-toggle{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:8px 10px;border-radius:9px;font-family:inherit;font-size:.8rem;font-weight:700;line-height:1;white-space:nowrap;text-decoration:none;cursor:pointer}
+  .home-page .mobile-header-cta{background:var(--teal-hot);color:#042028;border:1px solid var(--teal-hot)}
+  .home-page .mobile-menu-toggle{background:var(--navy);color:#fff;border:1px solid var(--navy)}
+  .home-page .mobile-menu-toggle svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+  .home-page .mobile-header-actions :focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+  .home-page .site-header .header-side{display:none;position:absolute;top:100%;left:0;right:0;width:100%;max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);overflow-y:auto;background:#fff;border-top:1px solid var(--line);border-bottom:3px solid var(--teal);box-shadow:0 18px 28px -18px rgba(7,26,48,.55)}
+  .home-page .site-header.menu-open .header-side{display:flex;flex-direction:column;align-items:stretch}
+  .home-page .site-header .site-nav{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;padding:6px 18px;border:0;order:-1}
+  .home-page .site-header .site-nav a{display:flex;align-items:center;min-height:46px;padding:10px 0;font-size:1rem;border-bottom:1px solid var(--line)}
+  .home-page .site-header .site-nav a:last-child{border-bottom:0}
+  .home-page .site-header .site-nav a[aria-current="page"]{color:var(--teal-ink)}
+  .home-page .site-header .utility-ribbon{align-self:stretch;clip-path:none;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:10px;padding:14px 18px;margin:0}
+  .home-page .site-header .utility-ribbon a{font-size:.88rem}
+}
+
+@media (max-width:359px){
+  .home-page .site-header .header-shell{padding:8px 10px;gap:6px}
+  .home-page .site-header .brand-logo{width:112px}
+  .home-page .mobile-header-actions{gap:4px}
+  .home-page .mobile-header-cta,.home-page .mobile-menu-toggle{padding:8px 7px;font-size:.74rem}
+}
